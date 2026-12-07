@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact | Veloxys</title>
+    <meta
+      name="description"
+      content="Contact Veloxys about design, construction, electrical, mechanical, smart building, IT and testing services."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --color-ink: #14202b;
+        --color-accent: #2c5f6e;
+        --color-accent-dark: #1f4753;
+        --color-paper: #f7f8f8;
+        --color-soft: #eceff0;
+        --color-line: #d9dfe1;
+        --color-mute: #4f5d68;
+        --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 6rem;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+      :focus-visible {
+        outline: 3px solid var(--color-accent);
+        outline-offset: 3px;
+      }
+    </style>
+  </head>
+  <body class="bg-paper font-sans text-xl leading-relaxed text-ink antialiased">
+    <header
+      class="sticky top-0 z-50 border-b border-line bg-paper/95 backdrop-blur"
+    >
+      <div
+        class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-10"
+      >
+        <a href="index.html" class="text-3xl font-bold tracking-tight"
+          >Veloxys<span class="text-accent">.</span></a
+        >
+        <nav
+          class="hidden items-center gap-10 text-lg font-medium lg:flex"
+          aria-label="Main"
+        >
+          <a href="index.html" class="hover:text-accent">Home</a
+          ><a href="about.html" class="hover:text-accent">About</a>
+          <div class="group relative">
+            <button
+              type="button"
+              class="hover:text-accent"
+              aria-haspopup="true"
+            >
+              Services
+            </button>
+            <div
+              class="invisible absolute left-1/2 top-full w-72 -translate-x-1/2 pt-4 opacity-0 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100"
+            >
+              <div
+                class="rounded-2xl border border-line bg-paper p-3 shadow-xl"
+              >
+                <a
+                  href="services/design.html"
+                  class="block rounded-xl px-5 py-3 hover:bg-soft hover:text-accent"
+                  >Design & Consultancy</a
+                ><a
+                  href="services/construction.html"
+                  class="block rounded-xl px-5 py-3 hover:bg-soft hover:text-accent"
+                  >Construction</a
+                ><a
+                  href="services/electrical.html"
+                  class="block rounded-xl px-5 py-3 hover:bg-soft hover:text-accent"
+                  >Electrical & Power</a
+                ><a
+                  href="services/mechanical.html"
+                  class="block rounded-xl px-5 py-3 hover:bg-soft hover:text-accent"
+                  >Mechanical</a
+                ><a
+                  href="services/smart-building.html"
+                  class="block rounded-xl px-5 py-3 hover:bg-soft hover:text-accent"
+                  >Smart Building</a
+                ><a
+                  href="services/it-cybersecurity.html"
+                  class="block rounded-xl px-5 py-3 hover:bg-soft hover:text-accent"
+                  >IT & Cybersecurity</a
+                ><a
+                  href="services/testing-maintenance.html"
+                  class="block rounded-xl px-5 py-3 hover:bg-soft hover:text-accent"
+                  >Testing & Maintenance</a
+                >
+              </div>
+            </div>
+          </div>
+          <a href="projects.html" class="hover:text-accent">Projects</a>
+          <a
+            href="contact.html"
+            class="rounded-full bg-accent px-7 py-3 text-white hover:bg-accent-dark"
+            >Contact us</a
+          >
+        </nav>
+        <button
+          id="menuBtn"
+          class="rounded-lg border border-line px-4 py-2 text-lg font-medium lg:hidden"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          Menu
+        </button>
+      </div>
+      <nav
+        id="mobileNav"
+        class="hidden border-t border-line px-6 pb-6 text-xl font-medium lg:hidden"
+        aria-label="Mobile"
+      >
+        <a href="index.html" class="block py-4">Home</a
+        ><a href="about.html" class="block py-4">About</a>
+        <p class="py-4 text-mute">Services</p>
+        <a href="services/design.html" class="block py-3 pl-6 text-lg text-mute"
+          >Design & Consultancy</a
+        ><a
+          href="services/construction.html"
+          class="block py-3 pl-6 text-lg text-mute"
+          >Construction</a
+        ><a
+          href="services/electrical.html"
+          class="block py-3 pl-6 text-lg text-mute"
+          >Electrical & Power</a
+        ><a
+          href="services/mechanical.html"
+          class="block py-3 pl-6 text-lg text-mute"
+          >Mechanical</a
+        ><a
+          href="services/smart-building.html"
+          class="block py-3 pl-6 text-lg text-mute"
+          >Smart Building</a
+        ><a
+          href="services/it-cybersecurity.html"
+          class="block py-3 pl-6 text-lg text-mute"
+          >IT & Cybersecurity</a
+        ><a
+          href="services/testing-maintenance.html"
+          class="block py-3 pl-6 text-lg text-mute"
+          >Testing & Maintenance</a
+        >
+        <a href="projects.html" class="block py-4">Projects</a
+        ><a href="contact.html" class="block py-4 text-accent">Contact us</a>
+      </nav>
+    </header>
+    <main>
+      <section class="mx-auto max-w-7xl px-6 py-24 md:py-40 lg:px-10">
+        <p class="mb-8 text-xl font-medium text-accent">Contact us</p>
+        <h1
+          class="max-w-5xl text-5xl font-bold leading-[1.05] tracking-tight md:text-7xl"
+        >
+          Tell us about your project.
+        </h1>
+        <p
+          class="mt-10 max-w-3xl text-2xl text-mute md:text-3xl md:leading-snug"
+        >
+          Share what you are building and which services you need. We reply
+          within one working day.
+        </p>
+      </section>
+      <section class="bg-soft py-28 md:py-40">
+        <div
+          class="mx-auto grid max-w-7xl gap-20 px-6 lg:grid-cols-12 lg:px-10"
+        >
+          <div class="space-y-10 lg:col-span-5">
+            <dl class="space-y-8 text-2xl">
+              <div>
+                <dt class="text-lg text-mute">Phone</dt>
+                <dd class="font-semibold">
+                  <a href="tel:+8801700000000">+880 1700 000000</a>
+                </dd>
+              </div>
+              <div>
+                <dt class="text-lg text-mute">Email</dt>
+                <dd class="font-semibold">
+                  <a href="mailto:hello@veloxys.com">hello@veloxys.com</a>
+                </dd>
+              </div>
+              <div>
+                <dt class="text-lg text-mute">Office</dt>
+                <dd class="font-semibold">Dhaka, Bangladesh</dd>
+              </div>
+              <div>
+                <dt class="text-lg text-mute">Hours</dt>
+                <dd class="font-semibold">Sunday to Thursday, 9:00 to 18:00</dd>
+              </div>
+            </dl>
+            <div class="rounded-3xl border border-line bg-paper p-8">
+              <h2 class="text-3xl font-bold">What happens next</h2>
+              <ol class="mt-6 space-y-5 text-xl text-mute">
+                <li>
+                  <strong class="text-ink">1. We review.</strong> A senior
+                  engineer reads your brief.
+                </li>
+                <li>
+                  <strong class="text-ink">2. We call.</strong> We clarify
+                  scope, site and timeline.
+                </li>
+                <li>
+                  <strong class="text-ink">3. We propose.</strong> You receive a
+                  plan and quotation.
+                </li>
+              </ol>
+            </div>
+          </div>
+          <form
+            id="cf"
+            class="space-y-8 rounded-3xl border border-line bg-paper p-8 md:p-12 lg:col-span-7"
+          >
+            <div class="grid gap-8 md:grid-cols-2">
+              <div>
+                <label for="n" class="mb-3 block text-lg font-medium"
+                  >Name</label
+                ><input
+                  id="n"
+                  required
+                  class="w-full rounded-xl border border-line bg-white px-5 py-4 text-xl"
+                />
+              </div>
+              <div>
+                <label for="c" class="mb-3 block text-lg font-medium"
+                  >Company</label
+                ><input
+                  id="c"
+                  class="w-full rounded-xl border border-line bg-white px-5 py-4 text-xl"
+                />
+              </div>
+              <div>
+                <label for="e" class="mb-3 block text-lg font-medium"
+                  >Email</label
+                ><input
+                  id="e"
+                  type="email"
+                  required
+                  class="w-full rounded-xl border border-line bg-white px-5 py-4 text-xl"
+                />
+              </div>
+              <div>
+                <label for="p" class="mb-3 block text-lg font-medium"
+                  >Phone</label
+                ><input
+                  id="p"
+                  type="tel"
+                  class="w-full rounded-xl border border-line bg-white px-5 py-4 text-xl"
+                />
+              </div>
+            </div>
+            <div>
+              <label for="s" class="mb-3 block text-lg font-medium"
+                >Service</label
+              ><select
+                id="s"
+                class="w-full rounded-xl border border-line bg-white px-5 py-4 text-xl"
+              >
+                <option value="general">General enquiry</option>
+                <option value="design">Design & Consultancy</option>
+                <option value="construction">Construction</option>
+                <option value="electrical">Electrical & Power</option>
+                <option value="mechanical">HVAC & Fire Safety</option>
+                <option value="smart-building">Smart Building</option>
+                <option value="it-cybersecurity">IT & Cybersecurity</option>
+                <option value="testing-maintenance">
+                  Testing & Maintenance
+                </option>
+              </select>
+            </div>
+            <div>
+              <label for="m" class="mb-3 block text-lg font-medium"
+                >Project details</label
+              ><textarea
+                id="m"
+                rows="6"
+                required
+                class="w-full rounded-xl border border-line bg-white px-5 py-4 text-xl"
+              ></textarea>
+            </div>
+            <button
+              class="rounded-full bg-accent px-10 py-5 text-xl font-semibold text-white hover:bg-accent-dark"
+            >
+              Send enquiry
+            </button>
+            <p
+              id="ok"
+              class="hidden text-xl font-semibold text-accent"
+              role="status"
+            >
+              Thank you. We will reply within one working day.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="border-t border-line bg-soft">
+      <div
+        class="mx-auto grid max-w-7xl gap-14 px-6 py-20 md:grid-cols-3 lg:px-10"
+      >
+        <div>
+          <a href="index.html" class="text-3xl font-bold tracking-tight"
+            >Veloxys<span class="text-accent">.</span></a
+          >
+          <p class="mt-4 text-lg text-mute">
+            Design, build, power, secure and maintain.
+          </p>
+        </div>
+        <nav aria-label="Services" class="space-y-3 text-lg">
+          <a href="services/design.html" class="block hover:text-accent"
+            >Design & Consultancy</a
+          ><a href="services/construction.html" class="block hover:text-accent"
+            >Construction</a
+          ><a href="services/electrical.html" class="block hover:text-accent"
+            >Electrical & Power</a
+          ><a href="services/mechanical.html" class="block hover:text-accent"
+            >HVAC & Fire Safety</a
+          ><a
+            href="services/smart-building.html"
+            class="block hover:text-accent"
+            >Smart Building</a
+          ><a
+            href="services/it-cybersecurity.html"
+            class="block hover:text-accent"
+            >IT & Cybersecurity</a
+          ><a
+            href="services/testing-maintenance.html"
+            class="block hover:text-accent"
+            >Testing & Maintenance</a
+          >
+        </nav>
+        <nav aria-label="Company" class="space-y-3 text-lg">
+          <a href="about.html" class="block hover:text-accent">About</a
+          ><a href="projects.html" class="block hover:text-accent">Projects</a
+          ><a href="contact.html" class="block hover:text-accent">Contact</a>
+        </nav>
+      </div>
+      <p class="border-t border-line px-6 py-8 text-center text-lg text-mute">
+        &copy; 2026 Veloxys. All rights reserved.
+      </p>
+    </footer>
+    <script>
+      const mb = document.getElementById("menuBtn"),
+        mn = document.getElementById("mobileNav");
+      mb.addEventListener("click", () => {
+        const o = mn.classList.toggle("hidden");
+        mb.setAttribute("aria-expanded", !o);
+      });
+    </script>
+    <script>
+      const q = new URLSearchParams(location.search),
+        s = q.get("service"),
+        t = q.get("topic");
+      if (
+        s &&
+        [...document.getElementById("s").options].some((o) => o.value === s)
+      )
+        document.getElementById("s").value = s;
+      if (t)
+        document.getElementById("m").value =
+          "I would like to know more about: " + t + ".\n\n";
+      document.getElementById("cf").addEventListener("submit", (e) => {
+        e.preventDefault();
+        e.target.reset();
+        document.getElementById("ok").classList.remove("hidden");
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,85 @@
+1. Design, Consultancy & Approvals
+
+Architectural: conceptual plan, master plan, final layout, working drawings
+Industrial design: master plan, machine layout
+Structural: design drawings, working drawings, floor load plan, safety assessments, detailed engineering assessments
+Electrical design: SLD, layout, lightning protection, BOQ, solar design
+Fire design: detection, alarm, hydrant, sprinkler, emergency/exit lights, PA system, evacuation plan, fire management booklet
+Mechanical design: HVAC and VRF, ventilation, boiler, steam and air lines, ETP/STP/WTP, rainwater harvesting
+Plumbing design: fixtures, water supply, drainage, sewage
+Security design: CCTV, biometrics, access control, auto gate, BMS
+Survey: land sketch with measurements, soil test report
+Inspection and audits: electrical, fire, structural safety, energy audits
+Project and contract management, construction supervision, site inspection
+IT consultancy: business process reengineering, needs analysis, network design, security maturity assessment, government development projects
+Regulatory support: DESCO, DPDC, PDB, REB load sanction, Fire & Civil Defense design submission, NOC and certification, temporary fire certificates, GIS/KLM mapping for permissions
+
+2. Construction, Civil & Interior
+
+Aluminium formwork: walls, slabs, columns, beams, lift cores, stairs, balconies
+Retaining wall, basement and foundation formwork
+Safety platforms and on-site formwork training
+Civil works and civil construction (M K, with Dreamland JV)
+Waterproofing and heat-proofing materials
+Construction materials supply
+Interior solutions and fit-out
+Office furniture supply
+
+3. Electrical & Power
+
+Substations: transformers, HT/LT/PFI panels, switchgear, metering panels, VCB, ACB, LBS
+Distribution: MDB, SDB, busbar trunking, cabling, cable ladders and trays
+Components: circuit breakers (ABB, Energypac, Ligrand), capacitors, contactors, motors, dual-source energy meters, smart metering
+Backup power: UPS, online UPS, IPS, AVR, voltage stabilizers, generators (including air ducting and silencers)
+Batteries: lithium-ion, VRLA/HLR, battery charger cabinets, refurbishment
+Solar: OPEX and CAPEX models, rooftop, solar pumps
+Lighting: lights, switches, sockets, luminaires, aviation lamps
+Lightning protection and surge protection (conventional and digital)
+Power interface units
+R&D products: voltage dependent timer circuit, IPS load balancing, dummy load
+Retrofitting and spare parts
+
+4. Mechanical, HVAC & Fire Safety
+
+HVAC: split AC, VRF (LG, Panasonic, Dunham-Bush), precision AC, comfort AC
+Cooling towers, tower infill, AHU filters, HVAC chemicals and spare parts
+AC control unit (R&D)
+Fire detection and alarms
+Fire suppression (gas or foam), extinguishers, auto firefighting
+Lifts and elevators (Hyundai): supply, installation, spare parts
+Pumps (KSB, Pedrollo)
+Plumbing and industrial piping
+Treatment plants: ETP, STP, WTP
+
+5. Smart Building & Security
+
+CCTV and video surveillance (Dahua, Hikvision, IP cameras, DVR, NVR)
+Access control, biometrics, auto gate, car barriers
+Building automation: BMS, SCADA, PLC, industrial automation
+PABX, telephone, internet and networking
+TV dish and LAN/WiFi installation
+Smart building, smart city, smart card and ID systems, indoor/outdoor positioning, IoT (LonLord)
+
+6. IT, Software & Cybersecurity
+
+Infrastructure: network, servers, cloud, automated provisioning
+Microsoft: 365, Azure, Defender, Intune, Sentinel
+Cybersecurity: SIEM, SOC, VAPT, endpoint security, network hardening
+PKI deployment, WebTrust audits, digital lab setup
+Custom software: ERP, hospital management, university management
+Products: identity and access management, privileged access management, risk, audit and compliance management
+DevSecOps and email migration
+IT hardware: computers, printers, tablets
+Office equipment: TV, projector, monitor, fridge, microwave
+
+7. Testing, Maintenance & Support
+
+Electrical testing: thermal scan, insulation, earth resistance, transformer tests, breaker tests (contact resistance, tripping time, current injection, hi-pot), cable continuity and conductivity
+Environmental testing: air quality, CO, water pH and purity, lux, surface resistance, gas detection
+Maintenance: AMC for electrical, HVAC, fire, lifts, generators, load calculation
+Infrastructure and passive maintenance: telecom, data center, residential, commercial, industrial
+Managed IT services and 24x7 support desk
+Technical support: on-site, emergency, standby, warranty
+Training: electrical safety, fire safety, O&M, IT
+Manpower, logistics and technical staffing
+Admin services: generator refueling, electricity bill administration, monthly rent payment

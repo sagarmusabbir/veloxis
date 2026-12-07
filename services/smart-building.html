@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Smart Building & Security | Veloxys</title>
+    <meta
+      name="description"
+      content="Cameras, access control, automation and networks planned as one system, not four separate vendors."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --color-ink: #14202b;
+        --color-accent: #2c5f6e;
+        --color-accent-dark: #1f4753;
+        --color-paper: #f7f8f8;
+        --color-soft: #eceff0;
+        --color-line: #d9dfe1;
+        --color-mute: #4f5d68;
+        --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 6rem;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+      :focus-visible {
+        outline: 3px solid var(--color-accent);
+        outline-offset: 3px;
+      }
+    </style>
+  </head>
+  <body class="bg-paper font-sans text-xl leading-relaxed text-ink antialiased">
+    <header
+      class="sticky top-0 z-50 border-b border-line bg-paper/95 backdrop-blur"
+    >
+      <div
+        class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-10"
+      >
+        <a href="../index.html" class="text-3xl font-bold tracking-tight"
+          >Veloxys<span class="text-accent">.</span></a
+        >
+        <nav
+          class="hidden items-center gap-10 text-lg font-medium lg:flex"
+          aria-label="Main"
+        >
+          <a href="../index.html" class="hover:text-accent">Home</a
+          ><a href="../about.html" class="hover:text-accent">About</a>
+          <div class="group relative">
+            <button type="button" class="text-accent" aria-haspopup="true">
+              Services
+            </button>
+            <div
+              class="invisible absolute left-1/2 top-full w-72 -translate-x-1/2 pt-4 opacity-0 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100"
+            >
+              <div
+                class="rounded-2xl border border-line bg-paper p-3 shadow-xl"
+              >
+                <a
+                  href="design.html"
+                  class="block rounded-xl px-5 py-3 hover:bg-soft hover:text-accent"
+                  >Design & Consultancy</a
+                ><a
+                  href="construction.html"
+                  class="block rounded-xl px-5 py-3 hover:bg-soft hover:text-accent"
+                  >Construction</a
+                ><a
+                  href="electrical.html"
+                  class="block rounded-xl px-5 py-3 hover:bg-soft hover:text-accent"
+                  >Electrical & Power</a
+                ><a
+                  href="mechanical.html"
+                  class="block rounded-xl px-5 py-3 hover:bg-soft hover:text-accent"
+                  >Mechanical</a
+                ><a
+                  href="smart-building.html"
+                  class="block rounded-xl px-5 py-3 hover:bg-soft hover:text-accent"
+                  >Smart Building</a
+                ><a
+                  href="it-cybersecurity.html"
+                  class="block rounded-xl px-5 py-3 hover:bg-soft hover:text-accent"
+                  >IT & Cybersecurity</a
+                ><a
+                  href="testing-maintenance.html"
+                  class="block rounded-xl px-5 py-3 hover:bg-soft hover:text-accent"
+                  >Testing & Maintenance</a
+                >
+              </div>
+            </div>
+          </div>
+          <a href="../projects.html" class="hover:text-accent">Projects</a>
+          <a
+            href="../contact.html"
+            class="rounded-full bg-accent px-7 py-3 text-white hover:bg-accent-dark"
+            >Contact us</a
+          >
+        </nav>
+        <button
+          id="menuBtn"
+          class="rounded-lg border border-line px-4 py-2 text-lg font-medium lg:hidden"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          Menu
+        </button>
+      </div>
+      <nav
+        id="mobileNav"
+        class="hidden border-t border-line px-6 pb-6 text-xl font-medium lg:hidden"
+        aria-label="Mobile"
+      >
+        <a href="../index.html" class="block py-4">Home</a
+        ><a href="../about.html" class="block py-4">About</a>
+        <p class="py-4 text-mute">Services</p>
+        <a href="design.html" class="block py-3 pl-6 text-lg text-mute"
+          >Design & Consultancy</a
+        ><a href="construction.html" class="block py-3 pl-6 text-lg text-mute"
+          >Construction</a
+        ><a href="electrical.html" class="block py-3 pl-6 text-lg text-mute"
+          >Electrical & Power</a
+        ><a href="mechanical.html" class="block py-3 pl-6 text-lg text-mute"
+          >Mechanical</a
+        ><a href="smart-building.html" class="block py-3 pl-6 text-lg text-mute"
+          >Smart Building</a
+        ><a
+          href="it-cybersecurity.html"
+          class="block py-3 pl-6 text-lg text-mute"
+          >IT & Cybersecurity</a
+        ><a
+          href="testing-maintenance.html"
+          class="block py-3 pl-6 text-lg text-mute"
+          >Testing & Maintenance</a
+        >
+        <a href="../projects.html" class="block py-4">Projects</a
+        ><a href="../contact.html" class="block py-4 text-accent">Contact us</a>
+      </nav>
+    </header>
+    <main>
+      <section class="mx-auto max-w-7xl px-6 py-24 md:py-40 lg:px-10">
+        <p class="mb-8 text-xl font-medium text-accent">
+          <a href="../index.html" class="hover:underline">Home</a> / Services /
+          Smart Building
+        </p>
+        <h1
+          class="max-w-5xl text-5xl font-bold leading-[1.05] tracking-tight md:text-7xl"
+        >
+          Smart Building & Security
+        </h1>
+        <p
+          class="mt-10 max-w-3xl text-2xl text-mute md:text-3xl md:leading-snug"
+        >
+          Cameras, access control, automation and networks planned as one
+          system, not four separate vendors.
+        </p>
+        <a
+          href="../contact.html"
+          class="mt-14 inline-block rounded-full bg-accent px-10 py-5 text-xl font-semibold text-white hover:bg-accent-dark"
+          >Discuss this service</a
+        >
+        <img
+          src="https://images.unsplash.com/photo-1621874250030-554a558f0db6?q=80&w=1800&auto=format&fit=crop&ixlib=rb-4.1.0"
+          alt="Security camera and building systems"
+          width="1800"
+          height="750"
+          fetchpriority="high"
+          class="mt-24 aspect-[16/9] w-full rounded-3xl object-cover sm:aspect-[12/5]"
+        />
+      </section>
+      <section class="bg-ink py-20 text-white">
+        <dl
+          class="mx-auto grid max-w-7xl grid-cols-2 gap-x-6 gap-y-12 px-6 lg:grid-cols-4 lg:px-10"
+        >
+          <div>
+            <dd class="text-4xl font-bold tracking-tight md:text-5xl">2010</dd>
+            <dt class="mt-2 text-xl text-white/75">
+              LonLord partner established
+            </dt>
+          </div>
+          <div>
+            <dd class="text-4xl font-bold tracking-tight md:text-5xl">2</dd>
+            <dt class="mt-2 text-xl text-white/75">
+              Camera brands: Dahua and Hikvision
+            </dt>
+          </div>
+          <div>
+            <dd class="text-4xl font-bold tracking-tight md:text-5xl">24x7</dd>
+            <dt class="mt-2 text-xl text-white/75">Client service</dt>
+          </div>
+          <div>
+            <dd class="text-4xl font-bold tracking-tight md:text-5xl">IoT</dd>
+            <dt class="mt-2 text-xl text-white/75">
+              Smart cards, ID and positioning
+            </dt>
+          </div>
+        </dl>
+      </section>
+      <section class="bg-soft py-28 md:py-40">
+        <div class="mx-auto max-w-7xl px-6 lg:px-10">
+          <h2
+            class="max-w-4xl text-4xl font-bold leading-tight tracking-tight md:text-6xl"
+          >
+            What we do.
+          </h2>
+          <div class="mt-16">
+            <div class="grid items-stretch gap-6 md:grid-cols-2">
+              <article
+                class="flex flex-col rounded-3xl border border-line bg-paper p-8 md:p-10"
+              >
+                <div
+                  class="flex size-16 items-center justify-center rounded-2xl bg-accent/10 text-accent"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    class="size-8"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z" />
+                    <path d="m9 12 2 2 4-4" />
+                  </svg>
+                </div>
+                <h3 class="mt-8 text-3xl font-bold leading-snug">
+                  Video surveillance
+                </h3>
+                <ul class="mt-6 space-y-3 text-xl text-mute">
+                  <li class="flex gap-3">
+                    <span
+                      class="mt-3 size-2 shrink-0 rounded-full bg-accent"
+                    ></span
+                    ><span>CCTV</span>
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="mt-3 size-2 shrink-0 rounded-full bg-accent"
+                    ></span
+                    ><span>DVR and NVR</span>
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="mt-3 size-2 shrink-0 rounded-full bg-accent"
+                    ></span
+                    ><span>Bullet cameras</span>
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="mt-3 size-2 shrink-0 rounded-full bg-accent"
+                    ></span
+                    ><span>IP based cameras</span>
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="mt-3 size-2 shrink-0 rounded-full bg-accent"
+                    ></span
+                    ><span>Dahua and Hikvision</span>
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="mt-3 size-2 shrink-0 rounded-full bg-accent"
+                    ></span
+                    ><span
+                      >Security surveillance through intelligent cameras</span
+                    >
+                  </li>
+                </ul>
+                <a
+                  href="../contact.html?service=smart-building&topic=Video%20surveillance"
+                  class="mt-8 inline-block self-start rounded-full border-2 border-accent px-7 py-3 text-lg font-semibold text-accent hover:bg-accent hover:text-white"
+                  >Enquire about this</a
+                >
+              </article>
+              <article
+                class="flex flex-col rounded-3xl border border-line bg-paper p-8 md:p-10"
+              >
+                <div
+                  class="flex size-16 items-center justify-center rounded-2xl bg-accent/10 text-accent"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    class="size-8"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z" />
+                    <path d="m9 12 2 2 4-4" />
+                  </svg>
+                </div>
+                <h3 class="mt-8 text-3xl font-bold leading-snug">
+                  Access control and security
+                </h3>
+                <ul class="mt-6 space-y-3 text-xl text-mute">
+                  <li class="flex gap-3">
+                    <span
+                      class="mt-3 size-2 shrink-0 rounded-full bg-accent"
+                    ></span
+                    ><span>Access control systems</span>
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="mt-3 size-2 shrink-0 rounded-full bg-accent"
+                    ></span
+                    ><span>Biometric systems</span>
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="mt-3 size-2 shrink-0 rounded-full bg-accent"
+                    ></span
+                    ><span>Auto gate and car barrier</span>
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="mt-3 size-2 shrink-0 rounded-full bg-accent"
+                    ></span
+                    ><span>Burglar alarm</span>
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="mt-3 size-2 shrink-0 rounded-full bg-accent"
+                    ></span
+                    ><span>Security system design and BOQ</span>
+                  </li>
+                </ul>
+                <a
+                  href="../contact.html?service=smart-building&topic=Access%20control%20and%20security"
+                  class="mt-8 inline-block self-start rounded-full border-2 border-accent px-7 py-3 text-lg font-semibold text-accent hover:bg-accent hover:text-white"
+                  >Enquire about this</a
+                >
+              </article>
+              <article
+                class="flex flex-col rounded-3xl border border-line bg-paper p-8 md:p-10"
+              >
+                <div
+                  class="flex size-16 items-center justify-center rounded-2xl bg-accent/10 text-accent"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    class="size-8"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z" />
+                    <path d="m9 12 2 2 4-4" />
+                  </svg>
+                </div>
+                <h3 class="mt-8 text-3xl font-bold leading-snug">Automation</h3>
+                <ul class="mt-6 space-y-3 text-xl text-mute">
+                  <li class="flex gap-3">
+                    <span
+                      class="mt-3 size-2 shrink-0 rounded-full bg-accent"
+                    ></span
+                    ><span>Building Management System (BMS)</span>
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="mt-3 size-2 shrink-0 rounded-full bg-accent"
+                    ></span
+                    ><span>SCADA</span>
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="mt-3 size-2 shrink-0 rounded-full bg-accent"
+                    ></span
+                    ><span>PLC</span>
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="mt-3 size-2 shrink-0 rounded-full bg-accent"
+                    ></span
+                    ><span>Smart metering</span>
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="mt-3 size-2 shrink-0 rounded-full bg-accent"
+                    ></span
+                    ><span>Industrial intelligence and automation</span>
+                  </li>
+                </ul>
+                <a
+                  href="../contact.html?service=smart-building&topic=Automation"
+                  class="mt-8 inline-block self-start rounded-full border-2 border-accent px-7 py-3 text-lg font-semibold text-accent hover:bg-accent hover:text-white"
+                  >Enquire about this</a
+                >
+              </article>
+              <article
+                class="flex flex-col rounded-3xl border border-line bg-paper p-8 md:p-10"
+              >
+                <div
+                  class="flex size-16 items-center justify-center rounded-2xl bg-accent/10 text-accent"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    class="size-8"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z" />
+                    <path d="m9 12 2 2 4-4" />
+                  </svg>
+                </div>
+                <h3 class="mt-8 text-3xl font-bold leading-snug">
+                  Communications and networks
+                </h3>
+                <ul class="mt-6 space-y-3 text-xl text-mute">
+                  <li class="flex gap-3">
+                    <span
+                      class="mt-3 size-2 shrink-0 rounded-full bg-accent"
+                    ></span
+                    ><span>PABX and telephone systems</span>
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="mt-3 size-2 shrink-0 rounded-full bg-accent"
+                    ></span
+                    ><span>Internet and networking</span>
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="mt-3 size-2 shrink-0 rounded-full bg-accent"
+                    ></span
+                    ><span>LAN and WiFi</span>
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="mt-3 size-2 shrink-0 rounded-full bg-accent"
+                    ></span
+                    ><span>TV dish systems</span>
+                  </li>
+                </ul>
+                <a
+                  href="../contact.html?service=smart-building&topic=Communications%20and%20networks"
+                  class="mt-8 inline-block self-start rounded-full border-2 border-accent px-7 py-3 text-lg font-semibold text-accent hover:bg-accent hover:text-white"
+                  >Enquire about this</a
+                >
+              </article>
+              <article
+                class="flex flex-col rounded-3xl border border-line bg-paper p-8 md:p-10"
+              >
+                <div
+                  class="flex size-16 items-center justify-center rounded-2xl bg-accent/10 text-accent"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    class="size-8"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z" />
+                    <path d="m9 12 2 2 4-4" />
+                  </svg>
+                </div>
+                <h3 class="mt-8 text-3xl font-bold leading-snug">
+                  Smart building and smart city
+                </h3>
+                <ul class="mt-6 space-y-3 text-xl text-mute">
+                  <li class="flex gap-3">
+                    <span
+                      class="mt-3 size-2 shrink-0 rounded-full bg-accent"
+                    ></span
+                    ><span
+                      >Electronic and intelligent system integration (EPC)</span
+                    >
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="mt-3 size-2 shrink-0 rounded-full bg-accent"
+                    ></span
+                    ><span>Smart city solutions</span>
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="mt-3 size-2 shrink-0 rounded-full bg-accent"
+                    ></span
+                    ><span>Smart and intelligent building solutions</span>
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="mt-3 size-2 shrink-0 rounded-full bg-accent"
+                    ></span
+                    ><span>Smart card and ID systems (Java smart card)</span>
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="mt-3 size-2 shrink-0 rounded-full bg-accent"
+                    ></span
+                    ><span>Indoor and outdoor positioning</span>
+                  </li>
+                  <li class="flex gap-3">
+                    <span
+                      class="mt-3 size-2 shrink-0 rounded-full bg-accent"
+                    ></span
+                    ><span>IoT integration</span>
+                  </li>
+                </ul>
+                <a
+                  href="../contact.html?service=smart-building&topic=Smart%20building%20and%20smart%20city"
+                  class="mt-8 inline-block self-start rounded-full border-2 border-accent px-7 py-3 text-lg font-semibold text-accent hover:bg-accent hover:text-white"
+                  >Enquire about this</a
+                >
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="bg-paper py-28 md:py-40">
+        <div class="mx-auto max-w-7xl px-6 lg:px-10">
+          <h2
+            class="max-w-4xl text-4xl font-bold leading-tight tracking-tight md:text-6xl"
+          >
+            Key features.
+          </h2>
+          <div class="mt-16">
+            <div class="mb-16 last:mb-0">
+              <h3 class="text-3xl font-bold">LonLord practice</h3>
+              <ul class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                <li
+                  class="flex gap-3 rounded-2xl border border-line bg-paper p-6 text-xl font-semibold"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    class="mt-1 size-6 shrink-0 text-accent"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m5 12 5 5 9-10" /></svg
+                  ><span
+                    >Electronic and intelligent system integration (EPC)</span
+                  >
+                </li>
+                <li
+                  class="flex gap-3 rounded-2xl border border-line bg-paper p-6 text-xl font-semibold"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    class="mt-1 size-6 shrink-0 text-accent"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m5 12 5 5 9-10" /></svg
+                  ><span>Smart city solutions</span>
+                </li>
+                <li
+                  class="flex gap-3 rounded-2xl border border-line bg-paper p-6 text-xl font-semibold"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    class="mt-1 size-6 shrink-0 text-accent"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m5 12 5 5 9-10" /></svg
+                  ><span>Smart and intelligent building solutions</span>
+                </li>
+                <li
+                  class="flex gap-3 rounded-2xl border border-line bg-paper p-6 text-xl font-semibold"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    class="mt-1 size-6 shrink-0 text-accent"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m5 12 5 5 9-10" /></svg
+                  ><span
+                    >Security surveillance through intelligent cameras</span
+                  >
+                </li>
+                <li
+                  class="flex gap-3 rounded-2xl border border-line bg-paper p-6 text-xl font-semibold"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    class="mt-1 size-6 shrink-0 text-accent"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m5 12 5 5 9-10" /></svg
+                  ><span>Industrial intelligence and automation</span>
+                </li>
+                <li
+                  class="flex gap-3 rounded-2xl border border-line bg-paper p-6 text-xl font-semibold"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    class="mt-1 size-6 shrink-0 text-accent"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m5 12 5 5 9-10" /></svg
+                  ><span>Smart card and ID systems (Java smart card)</span>
+                </li>
+                <li
+                  class="flex gap-3 rounded-2xl border border-line bg-paper p-6 text-xl font-semibold"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    class="mt-1 size-6 shrink-0 text-accent"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m5 12 5 5 9-10" /></svg
+                  ><span
+                    >Indoor and outdoor positioning and IoT integration</span
+                  >
+                </li>
+                <li
+                  class="flex gap-3 rounded-2xl border border-line bg-paper p-6 text-xl font-semibold"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    class="mt-1 size-6 shrink-0 text-accent"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m5 12 5 5 9-10" /></svg
+                  ><span
+                    >Partner based in Shanghai, China, established 2010</span
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="bg-soft py-28 md:py-40">
+        <div class="mx-auto max-w-7xl px-6 lg:px-10">
+          <h2
+            class="max-w-4xl text-4xl font-bold leading-tight tracking-tight md:text-6xl"
+          >
+            Delivered work.
+          </h2>
+          <div class="mt-16">
+            <div class="mb-16 last:mb-0">
+              <h3 class="text-3xl font-bold">Delivered examples</h3>
+              <ul class="mt-8 grid gap-6 md:grid-cols-2">
+                <li
+                  class="rounded-3xl border border-line bg-paper p-8 text-2xl font-semibold leading-snug"
+                >
+                  CCTV, PABX and 12 KW solar for a commercial tower with fire
+                  detection
+                </li>
+                <li
+                  class="rounded-3xl border border-line bg-paper p-8 text-2xl font-semibold leading-snug"
+                >
+                  Electrical, CCTV, telephone and PABX, LAN and WiFi, access
+                  control and TV dish systems for a members club
+                </li>
+                <li
+                  class="rounded-3xl border border-line bg-paper p-8 text-2xl font-semibold leading-snug"
+                >
+                  Consultancy for electro-mechanical, IT, CCTV, fire alarm,
+                  burglar alarm, PABX and networking systems for a bank branch
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="mx-auto max-w-7xl px-6 py-28 md:py-44 lg:px-10">
+        <h2
+          class="max-w-4xl text-4xl font-bold leading-tight tracking-tight md:text-6xl"
+        >
+          Other services.
+        </h2>
+        <ul class="mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <li>
+            <a
+              href="design.html"
+              class="block break-words rounded-2xl border border-line px-6 py-8 text-2xl font-semibold hover:border-accent hover:text-accent"
+              >Design, Consultancy & Approvals</a
+            >
+          </li>
+          <li>
+            <a
+              href="construction.html"
+              class="block break-words rounded-2xl border border-line px-6 py-8 text-2xl font-semibold hover:border-accent hover:text-accent"
+              >Construction, Civil & Interior</a
+            >
+          </li>
+          <li>
+            <a
+              href="electrical.html"
+              class="block break-words rounded-2xl border border-line px-6 py-8 text-2xl font-semibold hover:border-accent hover:text-accent"
+              >Electrical & Power</a
+            >
+          </li>
+          <li>
+            <a
+              href="mechanical.html"
+              class="block break-words rounded-2xl border border-line px-6 py-8 text-2xl font-semibold hover:border-accent hover:text-accent"
+              >Mechanical, HVAC & Fire Safety</a
+            >
+          </li>
+          <li>
+            <a
+              href="it-cybersecurity.html"
+              class="block break-words rounded-2xl border border-line px-6 py-8 text-2xl font-semibold hover:border-accent hover:text-accent"
+              >IT, Software & Cybersecurity</a
+            >
+          </li>
+          <li>
+            <a
+              href="testing-maintenance.html"
+              class="block break-words rounded-2xl border border-line px-6 py-8 text-2xl font-semibold hover:border-accent hover:text-accent"
+              >Testing, Maintenance & Support</a
+            >
+          </li>
+        </ul>
+      </section>
+      <section class="bg-accent py-28 text-white md:py-40">
+        <div class="mx-auto max-w-5xl px-6 text-center">
+          <h2
+            class="text-4xl font-bold leading-tight tracking-tight md:text-7xl"
+          >
+            Planning a project? Let us talk.
+          </h2>
+          <p class="mx-auto mt-8 max-w-2xl text-2xl text-white/85">
+            Tell us what you are building. We will come back within one working
+            day.
+          </p>
+          <a
+            href="../contact.html"
+            class="mt-12 inline-block rounded-full bg-white px-10 py-5 text-xl font-semibold text-accent-dark hover:bg-soft"
+            >Start a conversation</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="border-t border-line bg-soft">
+      <div
+        class="mx-auto grid max-w-7xl gap-14 px-6 py-20 md:grid-cols-3 lg:px-10"
+      >
+        <div>
+          <a href="../index.html" class="text-3xl font-bold tracking-tight"
+            >Veloxys<span class="text-accent">.</span></a
+          >
+          <p class="mt-4 text-lg text-mute">
+            Design, build, power, secure and maintain.
+          </p>
+        </div>
+        <nav aria-label="Services" class="space-y-3 text-lg">
+          <a href="design.html" class="block hover:text-accent"
+            >Design & Consultancy</a
+          ><a href="construction.html" class="block hover:text-accent"
+            >Construction</a
+          ><a href="electrical.html" class="block hover:text-accent"
+            >Electrical & Power</a
+          ><a href="mechanical.html" class="block hover:text-accent"
+            >HVAC & Fire Safety</a
+          ><a href="smart-building.html" class="block hover:text-accent"
+            >Smart Building</a
+          ><a href="it-cybersecurity.html" class="block hover:text-accent"
+            >IT & Cybersecurity</a
+          ><a href="testing-maintenance.html" class="block hover:text-accent"
+            >Testing & Maintenance</a
+          >
+        </nav>
+        <nav aria-label="Company" class="space-y-3 text-lg">
+          <a href="../about.html" class="block hover:text-accent">About</a
+          ><a href="../projects.html" class="block hover:text-accent"
+            >Projects</a
+          ><a href="../contact.html" class="block hover:text-accent">Contact</a>
+        </nav>
+      </div>
+      <p class="border-t border-line px-6 py-8 text-center text-lg text-mute">
+        &copy; 2026 Veloxys. All rights reserved.
+      </p>
+    </footer>
+    <script>
+      const mb = document.getElementById("menuBtn"),
+        mn = document.getElementById("mobileNav");
+      mb.addEventListener("click", () => {
+        const o = mn.classList.toggle("hidden");
+        mb.setAttribute("aria-expanded", !o);
+      });
+    </script>
+  </body>
+</html>
